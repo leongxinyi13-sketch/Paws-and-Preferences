@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paws & Preferences</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <header class="top-nav">
+            <div class="logo">Doggie.</div> <nav>
+                <a href="#">Home</a>
+                <a href="#">Dogs</a>
+                <a href="#">Cats</a>
+                <a href="#">About</a>
+            </nav>
+        </header>
+
+
+
+        <main class="main-layout" id="main-content">
+            <div class="side-action left">
+                <button id="btn-dislike" class="control-btn dislike"><i class="fas fa-times"></i></button>
+                <p>Swipe to skip</p>
+            </div>
+
+            <div id="card-stack"></div>
+
+            <div class="side-action right">
+                <button id="btn-like" class="control-btn like"><i class="fas fa-heart"></i></button>
+                <p>Swipe to like</p>
+            </div>
+        </main>
+
+
+
+        <section id="summary-view" class="hidden">
+            <h2>You're All Done!</h2>
+            <p id="summary-text"></p>
+            <div class="liked-grid" id="liked-grid"></div>
+            <button onclick="location.reload()" class="restart-btn">Start Over</button>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
